@@ -1,1 +1,1 @@
-The wiki for this project is meant to be a code- as well as project- and *thoughts* documentation, to help other devs wanting to start with SDL3 using C.
+The wiki for this project is meant to be a code- as well as project- and thought-process documentation, to help other devs wanting to start with SDL3 using C.
