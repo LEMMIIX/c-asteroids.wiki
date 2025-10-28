@@ -17,12 +17,12 @@ This page is the index to the architecture documentation. This documentation is 
 * [main][8]
 * [player][9]
 
-  [1]: https://github.com/LEMMIIX/shooty-triangle/wiki/Code_S_shapes
-  [2]: https://github.com/LEMMIIX/shooty-triangle/wiki/Code_ammo
-  [3]: https://github.com/LEMMIIX/shooty-triangle/wiki/Code_c_map
-  [4]: https://github.com/LEMMIIX/shooty-triangle/wiki/Code_common
-  [5]: https://github.com/LEMMIIX/shooty-triangle/wiki/Code_controller
-  [6]: https://github.com/LEMMIIX/shooty-triangle/wiki/Code_enemy
-  [7]: https://github.com/LEMMIIX/shooty-triangle/wiki/Code_font_and_text
-  [8]: https://github.com/LEMMIIX/shooty-triangle/wiki/Code_main
-  [9]: https://github.com/LEMMIIX/shooty-triangle/wiki/Code_player
+  [1]: https://github.com/LEMMIIX/shooty-triangle/wiki/Arch_S_shapes
+  [2]: https://github.com/LEMMIIX/shooty-triangle/wiki/Arch_ammo
+  [3]: https://github.com/LEMMIIX/shooty-triangle/wiki/Arch_c_map
+  [4]: https://github.com/LEMMIIX/shooty-triangle/wiki/Arch_common
+  [5]: https://github.com/LEMMIIX/shooty-triangle/wiki/Arch_controller
+  [6]: https://github.com/LEMMIIX/shooty-triangle/wiki/Arch_enemy
+  [7]: https://github.com/LEMMIIX/shooty-triangle/wiki/Arch_font_and_text
+  [8]: https://github.com/LEMMIIX/shooty-triangle/wiki/Arch_main
+  [9]: https://github.com/LEMMIIX/shooty-triangle/wiki/Arch_player
