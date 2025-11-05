@@ -10,7 +10,7 @@ This function is declared as `extern` and is initialized in `enemy.c`.<br>
 Detailed explanation can be found [here][1].<br>
 @return the enemy manager
 
-
+---
 
 ```c
 typedef struct player_ship {
@@ -27,7 +27,7 @@ This declares a new type definition `Player_ship` which will represent the playe
 @member health: is actually not used in the project, but provided to maybe enable a health-system in the future<br>
 @member score: player score. This increases if enemy destroyed or decreases if window border is hit<br>
 
-
+---
 
 ```c
 void create_player(Player_ship* player);
@@ -36,7 +36,7 @@ void create_player(Player_ship* player);
 This initializes the player object from the `typedef Player_ship`. It sets the default values for each member.<br>
 @param player: this passes an object from `typedef Player_ship` as reference of which the values shall be set.<br>
 
-
+---
 
 ```c
 bool got_hit_by_enemy(struct enemy_manager* EM);
