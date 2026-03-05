@@ -12,7 +12,7 @@ Detailed explanation can be found [here][1].<br>
 
 
 
----
+<br>---<br>
 
 
 
@@ -33,7 +33,7 @@ This declares a new type definition `Player_ship` which will represent the playe
 
 
 
----
+<br>---<br>
 
 
 
@@ -46,7 +46,7 @@ This initializes the player object from the `typedef Player_ship`. It sets the d
 
 
 
----
+<br>---<br>
 
 
 

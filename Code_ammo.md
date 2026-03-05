@@ -10,7 +10,7 @@ Projectile pool limit.<br>
 
 
 
----
+<br>---<br>
 
 
 
@@ -31,7 +31,7 @@ Bullet_Type bt = BASIC;
 
 
 
----
+<br>---<br>
 
 
 
@@ -71,7 +71,7 @@ Usage:
 
 
 
----
+<br>---<br>
 
 
 
@@ -99,7 +99,7 @@ Usage:
 
 
 
----
+<br>---<br>
 
 
 
@@ -128,7 +128,7 @@ bullets_manager_init();
 
 
 
----
+<br>---<br>
 
 
 
@@ -155,7 +155,7 @@ SDL_FPoint fp = calc_bullet_turn_angle();
 
 
 
----
+<br>---<br>
 
 
 
@@ -213,7 +213,7 @@ create_bullet(BASIC);
 
 
 
----
+<br>---<br>
 
 
 
@@ -268,7 +268,7 @@ update_bullets();
 
 
 
----
+<br>---<br>
 
 
 
@@ -303,7 +303,7 @@ free_all_bullets();
 
 
 
----
+<br>---<br>
 
 
 

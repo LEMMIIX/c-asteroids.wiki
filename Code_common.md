@@ -10,7 +10,7 @@ Definition for the window width.
 
 
 
----
+<br>---<br>
 
 
 
@@ -22,7 +22,7 @@ Definition for the window height.
 
 
 
----
+<br>---<br>
 
 
 
@@ -34,7 +34,7 @@ Definition for the font that is used.
 
 
 
----
+<br>---<br>
 
 
 
@@ -46,7 +46,7 @@ Definition for the speed at which all moving objects are orienting themselves ar
 
 
 
----
+<br>---<br>
 
 
 
@@ -58,7 +58,7 @@ Definition for the [delta time][1] that is used by all moving objects to be cons
 
 
 
----
+<br>---<br>
 
 
 
@@ -70,7 +70,7 @@ Definition for the renderer that is used to draw objects on.
 
 
 
----
+<br>---<br>
 
 
 
@@ -82,7 +82,7 @@ Definition for the window that is being created for the game.
 
 
 
----
+<br>---<br>
 
 
 
@@ -95,7 +95,7 @@ This makes the player position available globally.<br>
 
 
 
----
+<br>---<br>
 
 
 
@@ -108,7 +108,7 @@ This makes the mouse position available globally.<br>
 
 
 
----
+<br>---<br>
 
 
 
@@ -121,7 +121,7 @@ This makes the player rotation available globally.<br>
 
 
 
----
+<br>---<br>
 
 
 

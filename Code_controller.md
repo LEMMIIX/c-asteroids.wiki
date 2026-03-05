@@ -36,7 +36,7 @@ turn_the_thing(mouse_x, mouse_y);
 
 
 
----
+<br>---<br>
 
 
 
@@ -66,7 +66,7 @@ move_ship_up();
 
 
 
----
+<br>---<br>
 
 
 
@@ -96,7 +96,7 @@ move_ship_left();
 
 
 
----
+<br>---<br>
 
 
 
@@ -126,7 +126,7 @@ move_ship_down();
 
 
 
----
+<br>---<br>
 
 
 
@@ -156,7 +156,7 @@ move_ship_right();
 
 
 
----
+<br>---<br>
 
 
 
@@ -177,7 +177,7 @@ set_key_active(SDLK_W);
 
 
 
----
+<br>---<br>
 
 
 
@@ -198,7 +198,7 @@ set_key_inactive(SDLK_W);
 
 
 
----
+<br>---<br>
 
 
 
@@ -220,7 +220,7 @@ is_key_active(SDLK_W);
 
 
 
----
+<br>---<br>
 
 
 
@@ -242,7 +242,7 @@ flush_keystate();
 
 
 
----
+<br>---<br>
 
 
 
@@ -263,7 +263,7 @@ flush_mousepos();
 
 
 
----
+<br>---<br>
 
 
 

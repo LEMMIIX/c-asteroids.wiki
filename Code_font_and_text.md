@@ -24,7 +24,7 @@ This initiates the font using a predefined font inside `/resources/fonts/`.<br>
 
 
 
----
+<br>---<br>
 
 
 
@@ -60,7 +60,7 @@ print_text_to_screen_with_color("ballin\0", 50, 50, &renderer, some_sdl_color);
 
 
 
----
+<br>---<br>
 
 
 
@@ -95,7 +95,7 @@ print_text_to_screen_with_color("ballin\0", 50, 50, &renderer, some_sdl_color);
 
 
 
----
+<br>---<br>
 
 
 

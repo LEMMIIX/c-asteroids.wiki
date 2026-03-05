@@ -24,7 +24,7 @@ Usage:
 
 
 
----
+<br>---<br>
 
 
 
@@ -50,7 +50,7 @@ Usage:
 
 
 
----
+<br>---<br>
 
 
 
@@ -94,7 +94,7 @@ map_uint_bool_add(&map, SDLK_W);
 
 
 
----
+<br>---<br>
 
 
 
@@ -134,7 +134,7 @@ map_uint_bool_remove(&map, SDLK_W);
 
 
 
----
+<br>---<br>
 
 
 
@@ -168,7 +168,7 @@ map_uint_bool_get_value(&map, SDLK_W);
 
 
 
----
+<br>---<br>
 
 
 
@@ -201,7 +201,7 @@ map_uint_bool_set_value(&map, SDLK_W, TRUE);
 
 
 
----
+<br>---<br>
 
 
 
