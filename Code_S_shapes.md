@@ -25,7 +25,11 @@ S_Hex hex = {
 };
 ```
 
+
+
 ---
+
+
 
 ```c
 bool S_RenderHex(SDL_Renderer* renderer, S_Hex* hex);

@@ -34,7 +34,11 @@ Usage:
 turn_the_thing(mouse_x, mouse_y);
 ```
 
+
+
 ---
+
+
 
 ```c
 void move_ship_up() {
@@ -60,7 +64,11 @@ Usage:
 move_ship_up();
 ```
 
+
+
 ---
+
+
 
 ```c
 void move_ship_left() {
@@ -86,7 +94,11 @@ Usage:
 move_ship_left();
 ```
 
+
+
 ---
+
+
 
 ```c
 void move_ship_down() {
@@ -112,7 +124,11 @@ Usage:
 move_ship_down();
 ```
 
+
+
 ---
+
+
 
 ```c
 void move_ship_right() {
@@ -138,7 +154,11 @@ Usage:
 move_ship_right();
 ```
 
+
+
 ---
+
+
 
 ```c
 void set_key_active(unsigned int key) {
@@ -155,7 +175,11 @@ Usage:
 set_key_active(SDLK_W);
 ```
 
+
+
 ---
+
+
 
 ```c
 void set_key_inactive(unsigned int key) {
@@ -172,7 +196,11 @@ Usage:
 set_key_inactive(SDLK_W);
 ```
 
+
+
 ---
+
+
 
 ```c
 bool is_key_active(unsigned int key) {
@@ -190,7 +218,11 @@ Usage:
 is_key_active(SDLK_W);
 ```
 
+
+
 ---
+
+
 
 ```c
 void flush_keystate() {
@@ -208,7 +240,11 @@ Usage:
 flush_keystate();
 ```
 
+
+
 ---
+
+
 
 ```c
 void flush_mousepos() {
@@ -225,7 +261,11 @@ Usage:
 flush_mousepos();
 ```
 
+
+
 ---
+
+
 
 ```c
 void flush_playerpos() {

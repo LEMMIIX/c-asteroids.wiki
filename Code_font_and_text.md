@@ -22,7 +22,11 @@ bool font_init() {
 This initiates the font using a predefined font inside `/resources/fonts/`.<br>
 @return: FALSE if failed, otherwise TRUE<br>
 
+
+
 ---
+
+
 
 ```c
 void print_text_to_screen_with_color(const char* string, int x, int y, SDL_Renderer* renderer, SDL_Color color) {
@@ -54,7 +58,11 @@ Usage:
 print_text_to_screen_with_color("ballin\0", 50, 50, &renderer, some_sdl_color);
 ```
 
+
+
 ---
+
+
 
 ```c
 void print_text_to_screen(const char* string, int x, int y, SDL_Renderer* renderer) {
@@ -85,7 +93,11 @@ Usage:
 print_text_to_screen_with_color("ballin\0", 50, 50, &renderer, some_sdl_color);
 ```
 
+
+
 ---
+
+
 
 ```c
 void kill_font() {

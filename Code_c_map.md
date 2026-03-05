@@ -22,7 +22,11 @@ Usage:
 */
 ```
 
+
+
 ---
+
+
 
 ```c
 struct map_uint_bool {
@@ -44,7 +48,11 @@ Usage:
 */
 ```
 
+
+
 ---
+
+
 
 ```c
 int map_uint_bool_add(struct map_uint_bool** map, unsigned int key) {
@@ -84,7 +92,11 @@ Usage:
 map_uint_bool_add(&map, SDLK_W);
 ```
 
+
+
 ---
+
+
 
 ```c
 int map_uint_bool_remove(struct map_uint_bool** map, unsigned int key) {
@@ -120,7 +132,11 @@ Usage:
 map_uint_bool_remove(&map, SDLK_W);
 ```
 
+
+
 ---
+
+
 
 ```c
 bool map_uint_bool_get_value(struct map_uint_bool** map, unsigned int key) {
@@ -150,7 +166,11 @@ Usage:
 map_uint_bool_get_value(&map, SDLK_W);
 ```
 
+
+
 ---
+
+
 
 ```c
 int map_uint_bool_set_value(struct map_uint_bool** map, unsigned int key, bool active) {
@@ -179,7 +199,11 @@ Usage:
 map_uint_bool_set_value(&map, SDLK_W, TRUE);
 ```
 
+
+
 ---
+
+
 
 ```c
 void free_map_uint_bool(struct map_uint_bool** map) {

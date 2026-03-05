@@ -8,7 +8,11 @@
 
 Projectile pool limit.<br>
 
+
+
 ---
+
+
 
 ```c
 typedef enum bullet_type{
@@ -25,7 +29,11 @@ Usage:
 Bullet_Type bt = BASIC;
 ```
 
+
+
 ---
+
+
 
 ```c
 typedef struct bullet{
@@ -61,7 +69,11 @@ Usage:
 */
 ```
 
+
+
 ---
+
+
 
 ```c
 struct bullets_manager {
@@ -85,7 +97,11 @@ Usage:
 */
 ```
 
+
+
 ---
+
+
 
 ```c
 int bullets_manager_init() {
@@ -110,7 +126,11 @@ struct bullets_manager* BM = NULL;
 bullets_manager_init();
 ```
 
+
+
 ---
+
+
 
 ```c
 SDL_FPoint calc_bullet_turn_angle() {
@@ -133,7 +153,11 @@ Usage:
 SDL_FPoint fp = calc_bullet_turn_angle();
 ```
 
+
+
 ---
+
+
 
 ```c
 void create_bullet(Bullet_Type type) {
@@ -187,7 +211,11 @@ Usage:
 create_bullet(BASIC);
 ```
 
+
+
 ---
+
+
 
 ```c
 void update_bullets() {
@@ -238,7 +266,11 @@ Usage:
 update_bullets();
 ```
 
+
+
 ---
+
+
 
 ```c
 int free_all_bullets() {
@@ -269,7 +301,11 @@ Usage:
 free_all_bullets();
 ```
 
+
+
 ---
+
+
 
 ```c
 struct bullets_manager* get_bullets_manager() {

@@ -46,7 +46,11 @@ Game_state game_state;
 Player_ship ship;
 ```
 
+
+
 ---
+
+
 
 ## main game loop
 

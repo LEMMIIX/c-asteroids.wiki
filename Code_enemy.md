@@ -8,7 +8,11 @@
 
 Allowed number of enemies in the pool.<br>
 
+
+
 ---
+
+
 
 ```c
 typedef struct enemy {
@@ -43,7 +47,11 @@ Usage:
 */
 ```
 
+
+
 ---
+
+
 
 ```c
 struct enemy_manager {
@@ -65,7 +73,11 @@ Usage:
 */
 ```
 
+
+
 ---
+
+
 
 ```c
 int enemy_manager_init() {
@@ -91,7 +103,11 @@ struct enemy_manager* BM = NULL;
 enemy_manager_init();
 ```
 
+
+
 ---
+
+
 
 ```c
 SDL_FPoint calc_enemy_turn_angle(float x, float y) {
@@ -121,7 +137,11 @@ Usage:
 SDL_FPoint fp = calc_enemy_turn_angle();
 ```
 
+
+
 ---
+
+
 
 ```c
 void create_enemy() {
@@ -181,7 +201,11 @@ Usage:
 create_bullet(BASIC);
 ```
 
+
+
 ---
+
+
 
 ```c
 void update_enemies(struct bullets_manager* BM) {
@@ -249,7 +273,11 @@ Usage:
 update_enemies(&BM);
 ```
 
+
+
 ---
+
+
 
 ```c
 int free_all_enemies() {
@@ -280,7 +308,11 @@ Usage:
 free_all_enemies();
 ```
 
+
+
 ---
+
+
 
 ```c
 struct enemy_manager* get_enemy_manager() {
