@@ -10,11 +10,11 @@ Allowed number of enemies in the pool.<br>
 
 
 
-<br>
+&nbsp;
 
 ---
 
-<br>
+&nbsp;
 
 
 
@@ -53,11 +53,11 @@ Usage:
 
 
 
-<br>
+&nbsp;
 
 ---
 
-<br>
+&nbsp;
 
 
 
@@ -83,11 +83,11 @@ Usage:
 
 
 
-<br>
+&nbsp;
 
 ---
 
-<br>
+&nbsp;
 
 
 
@@ -117,11 +117,11 @@ enemy_manager_init();
 
 
 
-<br>
+&nbsp;
 
 ---
 
-<br>
+&nbsp;
 
 
 
@@ -155,11 +155,11 @@ SDL_FPoint fp = calc_enemy_turn_angle();
 
 
 
-<br>
+&nbsp;
 
 ---
 
-<br>
+&nbsp;
 
 
 
@@ -223,11 +223,11 @@ create_bullet(BASIC);
 
 
 
-<br>
+&nbsp;
 
 ---
 
-<br>
+&nbsp;
 
 
 
@@ -299,11 +299,11 @@ update_enemies(&BM);
 
 
 
-<br>
+&nbsp;
 
 ---
 
-<br>
+&nbsp;
 
 
 
@@ -338,11 +338,11 @@ free_all_enemies();
 
 
 
-<br>
+&nbsp;
 
 ---
 
-<br>
+&nbsp;
 
 
 
